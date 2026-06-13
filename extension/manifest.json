@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "AI Prompt Enhancer",
+  "version": "1.0",
+  "description": "Enhance prompts in Copilot using AI backend",
+  "permissions": ["activeTab"],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+  "https://copilot.microsoft.com/*",
+  "https://chat.openai.com/*",
+  "https://chatgpt.com/*",
+  "https://gemini.google.com/*",
+  "https://claude.ai/*",
+  "https://perplexity.ai/*",
+  "https://igpt.intel.com/*",
+  "https://www.bing.com/*"
+
+      ],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}
