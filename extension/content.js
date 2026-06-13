@@ -377,7 +377,7 @@ function createUI() {
     try {
 
       const response = await fetch(
-        "http://127.0.0.1:8000/enhance",
+        "https://ai-prompt-enhancer-ea9r.onrender.com/enhance",
         {
           method: "POST",
           headers: {
